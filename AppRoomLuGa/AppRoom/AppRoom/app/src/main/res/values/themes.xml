@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema principal do aplicativo (Modo Claro) -->
+    <style name="Theme.AppRoom" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Cor primária da barra de topo -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <!-- Variação escura da cor primária para a barra de status -->
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <!-- Cor de destaque para botões, checkboxes, etc. -->
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <!-- Cor de fundo padrão para todas as telas -->
+        <item name="android:windowBackground">@color/windowBackground</item>
+        
+        <!-- Cor padrão do texto -->
+        <item name="android:textColorPrimary">@color/textColorPrimary</item>
+
+        <!-- Estilo dos botões -->
+        <item name="buttonStyle">@style/AppTheme.Button</item>
+    </style>
+
+    <!-- Estilo customizado para os botões -->
+    <style name="AppTheme.Button" parent="Widget.AppCompat.Button.Colored">
+        <item name="colorButtonNormal">@color/colorAccent</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+</resources>
